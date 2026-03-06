@@ -1,0 +1,180 @@
+00:00:00.007442 main     VirtualBox COM Server 7.2.0 r170228 win.amd64 (Aug 13 2025 21:53:30) release log
+00:00:00.007796 main     Log opened 2025-11-12T22:51:24.570554900Z
+00:00:00.007800 main     Build Type: release
+00:00:00.007815 main     OS Product: Windows 11
+00:00:00.007997 main     OS Release: 10.0.26100.6899
+00:00:00.007999 main     OS Service Pack: 
+00:00:00.252853 main     DMI Product Name: HP Laptop 15-dw1xxx
+00:00:00.282034 main     DMI Product Version: Type1ProductConfigId
+00:00:00.282047 main     Firmware type: UEFI
+00:00:00.282672 main     Secure Boot: Enabled
+00:00:00.283018 main     Host RAM: 7996MB (7.8GB) total, 1545MB available
+00:00:00.283038 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.283040 main     Process ID: 21312
+00:00:00.283041 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.283332 main     Windows Features:
+00:00:00.283334 main       Core Isolation (Memory Integrity): DISABLED
+00:00:00.586097          VirtualBox: object creation starts
+00:00:00.587688          Home directory: 'C:\Users\yahir\.VirtualBox'
+00:00:00.589319          Installed Drivers:
+00:00:00.634183          Loading settings file "C:\Users\yahir\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.644208          usbLibGetDevices: Starting USB device enumeration
+00:00:00.670370          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:00:00.671144          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:00:00.673561          usbLibGetDevices: Found 2 USB devices, 0 captured
+00:00:00.675466          USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00a)
+00:00:00.676449          USB: Unknown USB device detected (idVendor: 0x30c9, idProduct: 0x0013)
+00:00:00.750174          HostDnsMonitor: initializing
+00:00:00.765041          HostDnsMonitor: updating information
+00:00:00.765590          HostDnsMonitor: old information
+00:00:00.765591            no server entries
+00:00:00.765592            no domain set
+00:00:00.765593            no search string entries
+00:00:00.765593          HostDnsMonitor: new information
+00:00:00.765594            server 1: 172.16.0.1
+00:00:00.765595            server 2: 8.8.8.8
+00:00:00.765595            no domain set
+00:00:00.765595            no search string entries
+00:00:00.819600          VD: VDInit finished with VINF_SUCCESS
+00:00:00.832748          Platform architecture set to 'x86'
+00:00:00.858676          Loading settings file "C:\Users\yahir\VirtualBox VMs\SistemasO2\SistemasO2.vbox" with version "1.19-windows"
+00:00:00.862881          Platform architecture set to 'x86'
+00:00:00.867130          Platform architecture set to 'x86'
+00:00:00.888468          Loading settings file "C:\Users\yahir\VirtualBox VMs\SOpertaivos2\SOpertaivos2.vbox" with version "1.19-windows"
+00:00:00.888815          Platform architecture set to 'x86'
+00:00:00.890651          VirtualBox: object created
+00:00:02.337609          Saving settings file "C:\Users\yahir\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:02.343037          Finished saving settings file "C:\Users\yahir\.VirtualBox\VirtualBox.xml"
+00:00:02.343833          Saving settings file "C:\Users\yahir\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:02.348966          Finished saving settings file "C:\Users\yahir\.VirtualBox\VirtualBox.xml"
+00:00:02.352955          Saving settings file "C:\Users\yahir\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:02.360846          Finished saving settings file "C:\Users\yahir\.VirtualBox\VirtualBox.xml"
+00:00:02.416508          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:02.559178          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:04.615906          Launched VM: 1528605264 pid: 11708 (0x2dbc) frontend: GUI/Qt name: SOpertaivos2
+00:00:04.697850          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:04.725070          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:16.429964          Platform architecture set to 'x86'
+00:00:16.709747          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:16.715498          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:18.279630          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:00:22.864660          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:30.264184          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:30.284206          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:30.296172          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:30.614867          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:30.648322          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:31.714106          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:31.714950          HostDnsMonitorProxy::GetDomainName: no domain set
+00:00:31.715025          HostDnsMonitorProxy::GetNameServers:
+00:00:31.715037            name server 1: 172.16.0.1
+00:00:31.715042            name server 2: 8.8.8.8
+00:00:31.715098          HostDnsMonitorProxy::GetSearchStrings:
+00:00:31.715109            no search string entries
+00:00:31.736110          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:31.855823          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:31.929282          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:02:30.457579 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:02:36.396095 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:02:36.398813 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:03:09.642603 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:03:09.646080 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:03:14.394637 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:03:19.451997 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:03:33.541581 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:04:17.774159 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:04:18.099273 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:04:19.168641 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:04:21.085389 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:04:21.801237 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:04:21.826465 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:04:22.201756 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:04:23.171565 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00a)
+00:06:23.207803 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:06:30.361797 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:07:05.227760 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:08:43.460900 dns-monitor HostDnsMonitor: updating information
+00:08:43.463015 dns-monitor HostDnsMonitor: unchanged
+00:10:37.537992 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:10:39.156807 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:10:39.363964 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:10:39.597102 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:10:39.644987 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00a)
+00:11:28.452402 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:11:28.988020 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:11:33.400853 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:11:35.789113 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:11:37.638497 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:11:38.033790 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:11:38.664479 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:11:38.669435 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00a)
+00:12:11.055408 dns-monitor HostDnsMonitor: updating information
+00:12:11.063621 dns-monitor HostDnsMonitor: unchanged
+00:14:58.047106 dns-monitor HostDnsMonitor: updating information
+00:14:58.049861 dns-monitor HostDnsMonitor: unchanged
+00:16:28.018243 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:16:28.756903 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:16:30.690899 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:16:31.267085 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:16:31.400561 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:16:32.025250 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:16:32.266402 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:16:32.452632 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:16:32.486063 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:16:36.012314 dns-monitor HostDnsMonitor: updating information
+00:16:36.014219 dns-monitor HostDnsMonitor: unchanged
+00:18:19.570459 MainPower Host suspending: Paused 1 VMs
+00:18:21.466258          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:18:30.360762          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:18:31.797079          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Paused)}, preserve=false aResultDetail=0
+00:19:07.187549 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:19:07.411241 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:19:08.437900 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:19:08.831483 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:19:08.953617 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:19:09.145031 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:20:00.313180 dns-monitor HostDnsMonitor: updating information
+00:20:00.320520 dns-monitor HostDnsMonitor: unchanged
+00:20:11.414220 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:20:23.781382 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:20:23.783667 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:20:23.875054 MainPower Host resumed: Resumed 1 VMs
+00:20:27.454602 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:20:30.712161 dns-monitor HostDnsMonitor: updating information
+00:20:30.713188 dns-monitor HostDnsMonitor: unchanged
+00:20:38.059532 USBPROXY USB: Unknown USB device detected (idVendor: 0x0bda, idProduct: 0xb00a)
+00:20:48.944755 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:20:56.756149 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:20:58.408045 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:21:01.508902 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:21:03.736972 dns-monitor HostDnsMonitor: updating information
+00:21:03.744780 dns-monitor HostDnsMonitor: unchanged
+00:21:06.599412 dns-monitor HostDnsMonitor: updating information
+00:21:06.599975 dns-monitor HostDnsMonitor: unchanged
+00:21:08.353431 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:21:16.409459          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:21:40.256157 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:21:50.293250 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:21:51.862258 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:21:58.857001 Watcher  Saving settings file "C:\Users\yahir\VirtualBox VMs\SOpertaivos2\SOpertaivos2.vbox" with version "1.19-windows"
+00:22:00.032547 Watcher  Finished saving settings file "C:\Users\yahir\VirtualBox VMs\SOpertaivos2\SOpertaivos2.vbox"
+00:22:06.768128 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:22:13.343811          Platform architecture set to 'x86'
+00:22:13.370646          Platform architecture set to 'x86'
+00:22:13.383495          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={Machine is not locked for session (session state: Unlocked)}, preserve=false aResultDetail=0
+00:22:13.396683          Platform architecture set to 'x86'
+00:22:13.411362          Platform architecture set to 'x86'
+00:22:13.425079          Platform architecture set to 'x86'
+00:22:13.429801          Platform architecture set to 'x86'
+00:22:30.069418 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:22:30.076983 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:22:31.336967 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:22:35.811682 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:22:35.813700 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:22:35.839478 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:22:37.843608 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:22:37.844769 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&123620b3&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:22:37.851405 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:22:47.836528 main     WM_QUERYENDSESSION: shutdown (0x00000000)
+00:22:47.837529 main     VBoxSvc has active connections: bActivity = false, lock count = 2
+00:22:50.051364 main     WM_ENDSESSION: critical (TRUE/0x40000000)

@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-d69e60a1-7002-488d-b8d5-8b72dff29582.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 305f7ab4-e9e6-4062-bf93-642684693934"
+  },
+  "pid": 1044,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1772634236711,
+  "workspaceFolders": [
+    "c:\\Users\\yahir\\OneDrive\\Documentos\\Algoritmos de Busqueda"
+  ],
+  "isTrusted": true
+}

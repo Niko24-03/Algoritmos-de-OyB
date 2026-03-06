@@ -1,0 +1,63 @@
+{
+    "pregunta": "\u00bfEs un animal vertebrado?",
+    "si": {
+        "pregunta": "\u00bfEs un mam\u00edfero?",
+        "si": {
+            "pregunta": "\u00bfEs dom\u00e9stico?",
+            "si": {
+                "pregunta": "\u00bfLadra?",
+                "si": {
+                    "pregunta": "Perro"
+                },
+                "no": {
+                    "pregunta": "Gato"
+                }
+            },
+            "no": {
+                "pregunta": "\u00bfEs muy grande?",
+                "si": {
+                    "pregunta": "Elefante"
+                },
+                "no": {
+                    "pregunta": "Le\u00f3n"
+                }
+            }
+        },
+        "no": {
+            "pregunta": "\u00bfPuede volar?",
+            "si": {
+                "pregunta": "\u00c1guila"
+            },
+            "no": {
+                "pregunta": "\u00bfVive en el agua?",
+                "si": {
+                    "pregunta": "Tibur\u00f3n"
+                },
+                "no": {
+                    "pregunta": "Serpiente"
+                }
+            }
+        }
+    },
+    "no": {
+        "pregunta": "\u00bfTiene muchas patas?",
+        "si": {
+            "pregunta": "\u00bfTiene Antenas?",
+            "si": {
+                "pregunta": "Cucaracha"
+            },
+            "no": {
+                "pregunta": "Ara\u00f1a"
+            }
+        },
+        "no": {
+            "pregunta": "\u00bfEs muy peque\u00f1o?",
+            "si": {
+                "pregunta": "Hormiga"
+            },
+            "no": {
+                "pregunta": "Gusano"
+            }
+        }
+    }
+}
